@@ -1,6 +1,7 @@
 from redis import Redis
+from src.models.redis.repositories.interface.redis_repository_interface import RedisRepositoryInterface
 
-class RedisRepository:
+class RedisRepository(RedisRepositoryInterface):
     def __init__(self, conn: Redis) -> None:
         self.redis_conn = conn
 

@@ -1,7 +1,7 @@
 from sqlite3 import Connection as SqliteConnection
 
 class ConnectionHandler:
-    def __init__(self):
+    def __init__(self) -> None:
         self.conn = None
         self.connection_string = "database.db"
 

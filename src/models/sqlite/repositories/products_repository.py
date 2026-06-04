@@ -1,6 +1,7 @@
 from sqlite3 import Connection as SqliteConnection
+from src.models.sqlite.repositories.interface.products_repository_interface import ProductsRepositoryInterface
 
-class ProductsRepository:
+class ProductsRepository(ProductsRepositoryInterface):
     def __init__(self, connection: SqliteConnection) -> None:
         self.conn = connection
 
@@ -20,3 +21,6 @@ class ProductsRepository:
         ''',
         (name, price, quantity)
         )
+        self.conn.commit()
+
+    
