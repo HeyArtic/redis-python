@@ -11,3 +11,5 @@ class RedisConnection:
         if self.conn is None:
             self.connect()
         return self.conn
+    
+redis_connection = RedisConnection()
